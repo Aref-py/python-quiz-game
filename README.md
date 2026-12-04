@@ -1,2 +1,17 @@
-# QUIZ-GAME-with-Python
-A simple Python multiple-choice quiz game about Earth science, featuring automatic score calculation, percentage results, and detailed feedback on incorrect answers.
+# Python GUI Calculator
+
+A graphical calculator built with Python and Tkinter.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Clear button
+
+## Requirements
+- Python 3.x
+- Tkinter
+
+## Author
+Aref
